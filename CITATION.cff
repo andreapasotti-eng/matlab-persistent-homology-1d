@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "1D Persistent Homology in Pure MATLAB"
+authors:
+  - family-names: "Pasotti"
+    given-names: "Andrea"
+abstract: >-
+  Pure-MATLAB 1D Topological Data Analysis via Kernel Density Estimation superlevel-set filtration with Elder-Rule component tracking for automated modality detection.
+keywords:
+  - persistent-homology
+  - topological-data-analysis
+  - kde
+  - bimodal-distribution
+  - matlab
+license: MIT
+repository-code: "https://github.com/andreapasotti-eng/matlab-persistent-homology-1d"
